@@ -647,6 +647,366 @@
     "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
     "PointType" : 1
   },
+  "1014001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_Normal.png",
+    "PointType" : 2
+  },
+  "1014002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_BP.png",
+    "PointType" : 2
+  },
+  "1014003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_Ultra.png",
+    "PointType" : 2
+  },
+  "1014004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_Passive.png",
+    "PointType" : 2
+  },
+  "1014007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_Maze.png",
+    "PointType" : 2
+  },
+  "1014101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1014102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1014103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1014_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1014201" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1014202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1014203" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1014204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1014205" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1014206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1014207" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1014208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1014209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1014210" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1015001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_Normal.png",
+    "PointType" : 2
+  },
+  "1015002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_BP.png",
+    "PointType" : 2
+  },
+  "1015003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_Ultra.png",
+    "PointType" : 2
+  },
+  "1015004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_Passive.png",
+    "PointType" : 2
+  },
+  "1015007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_Maze.png",
+    "PointType" : 2
+  },
+  "1015101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1015102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1015103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1015_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1015201" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1015202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1015203" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1015204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1015205" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1015206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1015207" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1015208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1015209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1015210" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "11004001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_Normal.png",
+    "PointType" : 2
+  },
+  "11004002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_BP.png",
+    "PointType" : 2
+  },
+  "11004003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_Ultra.png",
+    "PointType" : 2
+  },
+  "11004004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_Passive.png",
+    "PointType" : 2
+  },
+  "11004007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_Maze.png",
+    "PointType" : 2
+  },
+  "11004101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11004102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11004103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11004_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11004201" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11004202" : {
+    "IconPath" : "SpriteOutput/UI/IconImaginaryAddedRatio.png",
+    "PointType" : 1
+  },
+  "11004203" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11004204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11004205" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11004206" : {
+    "IconPath" : "SpriteOutput/UI/IconImaginaryAddedRatio.png",
+    "PointType" : 1
+  },
+  "11004207" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11004208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11004209" : {
+    "IconPath" : "SpriteOutput/UI/IconImaginaryAddedRatio.png",
+    "PointType" : 1
+  },
+  "11004210" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11005001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_Normal.png",
+    "PointType" : 2
+  },
+  "11005002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_BP.png",
+    "PointType" : 2
+  },
+  "11005003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_Ultra.png",
+    "PointType" : 2
+  },
+  "11005004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_Passive.png",
+    "PointType" : 2
+  },
+  "11005007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_Maze.png",
+    "PointType" : 2
+  },
+  "11005101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11005102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11005103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11005_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11005201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11005202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11005203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11005204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11005205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11005206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11005207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11005208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11005209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11005210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11006001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_Normal.png",
+    "PointType" : 2
+  },
+  "11006002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_BP.png",
+    "PointType" : 2
+  },
+  "11006003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_Ultra.png",
+    "PointType" : 2
+  },
+  "11006004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_Passive.png",
+    "PointType" : 2
+  },
+  "11006007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_Maze.png",
+    "PointType" : 2
+  },
+  "11006101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11006102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11006103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11006_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11006201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11006202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11006203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11006204" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "11006205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11006206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11006207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11006208" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "11006209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11006210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
   "1101001" : {
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1101_Normal.png",
     "PointType" : 2
@@ -1327,6 +1687,26 @@
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1110_SkillTree3.png",
     "PointType" : 3
   },
+  "11102001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_Normal.png",
+    "PointType" : 2
+  },
+  "11102002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_BP.png",
+    "PointType" : 2
+  },
+  "11102003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_Ultra.png",
+    "PointType" : 2
+  },
+  "11102004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_Passive.png",
+    "PointType" : 2
+  },
+  "11102007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_Maze.png",
+    "PointType" : 2
+  },
   "1110201" : {
     "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
     "PointType" : 1
@@ -1365,6 +1745,58 @@
   },
   "1110210" : {
     "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11102101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11102102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11102103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11102_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11102201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11102202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11102203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11102204" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "11102205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11102206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11102207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11102208" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "11102209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11102210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
     "PointType" : 1
   },
   "1111001" : {
@@ -1509,6 +1941,438 @@
   },
   "1112210" : {
     "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "11205001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_Normal.png",
+    "PointType" : 2
+  },
+  "11205002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_BP.png",
+    "PointType" : 2
+  },
+  "11205003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_Ultra.png",
+    "PointType" : 2
+  },
+  "11205004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_Passive.png",
+    "PointType" : 2
+  },
+  "11205007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_Maze.png",
+    "PointType" : 2
+  },
+  "11205101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11205102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11205103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11205_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11205201" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11205202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "11205203" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11205204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11205205" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11205206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "11205207" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11205208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11205209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "11205210" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11212001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_Normal.png",
+    "PointType" : 2
+  },
+  "11212002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_BP.png",
+    "PointType" : 2
+  },
+  "11212003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_Ultra.png",
+    "PointType" : 2
+  },
+  "11212004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_Passive.png",
+    "PointType" : 2
+  },
+  "11212007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_Maze.png",
+    "PointType" : 2
+  },
+  "11212101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11212102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11212103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11212_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11212201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11212202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11212203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11212204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11212205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11212206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11212207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11212208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11212209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11212210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11217001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_Normal.png",
+    "PointType" : 2
+  },
+  "11217002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_BP.png",
+    "PointType" : 2
+  },
+  "11217003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_Ultra.png",
+    "PointType" : 2
+  },
+  "11217004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_Passive.png",
+    "PointType" : 2
+  },
+  "11217007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_Maze.png",
+    "PointType" : 2
+  },
+  "11217101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11217102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11217103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11217_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11217201" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11217202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11217203" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11217204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11217205" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11217206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11217207" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11217208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11217209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11217210" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11306001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_Normal.png",
+    "PointType" : 2
+  },
+  "11306002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_BP.png",
+    "PointType" : 2
+  },
+  "11306003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_Ultra.png",
+    "PointType" : 2
+  },
+  "11306004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_Passive.png",
+    "PointType" : 2
+  },
+  "11306007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_Maze.png",
+    "PointType" : 2
+  },
+  "11306101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11306102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11306103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11306_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11306201" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11306202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11306203" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11306204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11306205" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11306206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11306207" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11306208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11306209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "11306210" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "11307001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_Normal.png",
+    "PointType" : 2
+  },
+  "11307002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_BP.png",
+    "PointType" : 2
+  },
+  "11307003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_Ultra.png",
+    "PointType" : 2
+  },
+  "11307004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_Passive.png",
+    "PointType" : 2
+  },
+  "11307007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_Maze.png",
+    "PointType" : 2
+  },
+  "11307101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11307102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11307103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11307_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11307201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11307202" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "11307203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11307204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11307205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11307206" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "11307207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11307208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "11307209" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "11307210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "11310001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_Normal.png",
+    "PointType" : 2
+  },
+  "11310002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_BP.png",
+    "PointType" : 2
+  },
+  "11310003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_Ultra.png",
+    "PointType" : 2
+  },
+  "11310004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_Passive.png",
+    "PointType" : 2
+  },
+  "11310007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_Maze.png",
+    "PointType" : 2
+  },
+  "11310101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_SkillTree1.png",
+    "PointType" : 3
+  },
+  "11310102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_SkillTree2.png",
+    "PointType" : 3
+  },
+  "11310103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11310_SkillTree3.png",
+    "PointType" : 3
+  },
+  "11310201" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "11310202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11310203" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "11310204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11310205" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "11310206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11310207" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "11310208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "11310209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "11310210" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
     "PointType" : 1
   },
   "1201001" : {
@@ -4247,6 +5111,2246 @@
     "IconPath" : "SpriteOutput/UI/IconAttack.png",
     "PointType" : 1
   },
+  "1321001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_Normal.png",
+    "PointType" : 2
+  },
+  "1321002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_BP.png",
+    "PointType" : 2
+  },
+  "1321003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_Ultra.png",
+    "PointType" : 2
+  },
+  "1321004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_Passive.png",
+    "PointType" : 2
+  },
+  "1321007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_Maze.png",
+    "PointType" : 2
+  },
+  "1321101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1321102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1321103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1321_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1321201" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "1321202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1321203" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "1321204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1321205" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "1321206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1321207" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "1321208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1321209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1321210" : {
+    "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
+    "PointType" : 1
+  },
+  "1401001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_Normal.png",
+    "PointType" : 2
+  },
+  "1401002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_BP.png",
+    "PointType" : 2
+  },
+  "1401003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_Ultra.png",
+    "PointType" : 2
+  },
+  "1401004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_Passive.png",
+    "PointType" : 2
+  },
+  "1401007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_Maze.png",
+    "PointType" : 2
+  },
+  "1401101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1401102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1401103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1401_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1401201" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1401202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1401203" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1401204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1401205" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1401206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1401207" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1401208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1401209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1401210" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_Normal.png",
+    "PointType" : 2
+  },
+  "1402002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_BP.png",
+    "PointType" : 2
+  },
+  "1402003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_Ultra.png",
+    "PointType" : 2
+  },
+  "1402004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_Passive.png",
+    "PointType" : 2
+  },
+  "1402007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_Maze.png",
+    "PointType" : 2
+  },
+  "1402101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1402102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1402103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1402_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1402201" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1402203" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402204" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1402205" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1402207" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402208" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1402209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1402210" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1402301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11402_Servant01.png",
+    "PointType" : 4
+  },
+  "1402302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11402_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1403001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_Normal.png",
+    "PointType" : 2
+  },
+  "1403002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_BP.png",
+    "PointType" : 2
+  },
+  "1403003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_Ultra.png",
+    "PointType" : 2
+  },
+  "1403004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_Passive.png",
+    "PointType" : 2
+  },
+  "1403007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_Maze.png",
+    "PointType" : 2
+  },
+  "1403101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1403102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1403103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1403_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1403201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1403202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1403203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1403204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1403205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1403206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1403207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1403208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1403209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1403210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1404001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_Normal.png",
+    "PointType" : 2
+  },
+  "1404002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_BP.png",
+    "PointType" : 2
+  },
+  "1404003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_Ultra.png",
+    "PointType" : 2
+  },
+  "1404004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_Passive.png",
+    "PointType" : 2
+  },
+  "1404007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_Maze.png",
+    "PointType" : 2
+  },
+  "1404101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1404102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1404103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1404_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1404201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1404202" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1404203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1404204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1404205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1404206" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1404207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1404208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1404209" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1404210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1405001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_Normal.png",
+    "PointType" : 2
+  },
+  "1405002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_BP.png",
+    "PointType" : 2
+  },
+  "1405003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_Ultra.png",
+    "PointType" : 2
+  },
+  "1405004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_Passive.png",
+    "PointType" : 2
+  },
+  "1405007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_Maze.png",
+    "PointType" : 2
+  },
+  "1405101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1405102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1405103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1405_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1405201" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1405202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1405203" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1405204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1405205" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1405206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1405207" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1405208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1405209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1405210" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1406001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_Normal.png",
+    "PointType" : 2
+  },
+  "1406002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_BP.png",
+    "PointType" : 2
+  },
+  "1406003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_Ultra.png",
+    "PointType" : 2
+  },
+  "1406004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_Passive.png",
+    "PointType" : 2
+  },
+  "1406007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_Maze.png",
+    "PointType" : 2
+  },
+  "1406101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1406102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1406103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1406_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1406201" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1406202" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1406203" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1406204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "1406205" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1406206" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1406207" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1406208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "1406209" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1406210" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1407001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_Normal.png",
+    "PointType" : 2
+  },
+  "1407002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_BP.png",
+    "PointType" : 2
+  },
+  "1407003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_Ultra.png",
+    "PointType" : 2
+  },
+  "1407004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_Passive.png",
+    "PointType" : 2
+  },
+  "1407007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_Maze.png",
+    "PointType" : 2
+  },
+  "1407101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1407102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1407103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1407_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1407201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1407202" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1407203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1407204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1407205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1407206" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1407207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1407208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1407209" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1407210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1407301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11407_Servant01.png",
+    "PointType" : 4
+  },
+  "1407302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11407_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1408001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_Normal.png",
+    "PointType" : 2
+  },
+  "1408002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_BP.png",
+    "PointType" : 2
+  },
+  "1408003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_Ultra.png",
+    "PointType" : 2
+  },
+  "1408004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_Passive.png",
+    "PointType" : 2
+  },
+  "1408007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_Maze.png",
+    "PointType" : 2
+  },
+  "1408101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1408102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1408103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1408_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1408201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1408202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1408203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1408204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1408205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1408206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1408207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1408208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1408209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1408210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1409001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_Normal.png",
+    "PointType" : 2
+  },
+  "1409002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_BP.png",
+    "PointType" : 2
+  },
+  "1409003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_Ultra.png",
+    "PointType" : 2
+  },
+  "1409004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_Passive.png",
+    "PointType" : 2
+  },
+  "1409007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_Maze.png",
+    "PointType" : 2
+  },
+  "1409101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1409102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1409103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1409_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1409201" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1409202" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1409203" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1409204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1409205" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1409206" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1409207" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1409208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1409209" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1409210" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1409301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11409_Servant.png",
+    "PointType" : 4
+  },
+  "1409302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11409_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1410001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_Normal.png",
+    "PointType" : 2
+  },
+  "1410002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_BP.png",
+    "PointType" : 2
+  },
+  "1410003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_Ultra.png",
+    "PointType" : 2
+  },
+  "1410004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_Passive.png",
+    "PointType" : 2
+  },
+  "1410007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_Maze.png",
+    "PointType" : 2
+  },
+  "1410101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1410102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1410103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1410_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1410201" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1410202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1410203" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1410204" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "1410205" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1410206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1410207" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1410208" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusProbability.png",
+    "PointType" : 1
+  },
+  "1410209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1410210" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1412001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_Normal.png",
+    "PointType" : 2
+  },
+  "1412002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_BP.png",
+    "PointType" : 2
+  },
+  "1412003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_Ultra.png",
+    "PointType" : 2
+  },
+  "1412004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_Passive.png",
+    "PointType" : 2
+  },
+  "1412007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_Maze.png",
+    "PointType" : 2
+  },
+  "1412101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1412102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1412103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1412_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1412201" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1412202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1412203" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1412204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1412205" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1412206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1412207" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1412208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1412209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1412210" : {
+    "IconPath" : "SpriteOutput/UI/IconWindAddedRatio.png",
+    "PointType" : 1
+  },
+  "1413001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_Normal.png",
+    "PointType" : 2
+  },
+  "1413002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_BP.png",
+    "PointType" : 2
+  },
+  "1413003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_Ultra.png",
+    "PointType" : 2
+  },
+  "1413004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_Passive.png",
+    "PointType" : 2
+  },
+  "1413007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_Maze.png",
+    "PointType" : 2
+  },
+  "1413101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1413102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1413103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1413_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1413201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1413202" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1413203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1413204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1413205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1413206" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1413207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1413208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1413209" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1413210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1413301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11413_Servant03.png",
+    "PointType" : 4
+  },
+  "1413302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11413_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1414001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_Normal.png",
+    "PointType" : 2
+  },
+  "1414002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_BP.png",
+    "PointType" : 2
+  },
+  "1414003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_Ultra.png",
+    "PointType" : 2
+  },
+  "1414004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_Passive.png",
+    "PointType" : 2
+  },
+  "1414007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_Maze.png",
+    "PointType" : 2
+  },
+  "1414101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1414102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1414103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1414_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1414201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1414202" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1414203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1414204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1414205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1414206" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1414207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1414208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1414209" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1414210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1415001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_Normal.png",
+    "PointType" : 2
+  },
+  "1415002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_BP.png",
+    "PointType" : 2
+  },
+  "1415003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_Ultra.png",
+    "PointType" : 2
+  },
+  "1415004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_Passive.png",
+    "PointType" : 2
+  },
+  "1415007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_Maze.png",
+    "PointType" : 2
+  },
+  "1415101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1415102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1415103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1415_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1415201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1415202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1415203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1415204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1415205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1415206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1415207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1415208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1415209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1415210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1415301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11415_Servant.png",
+    "PointType" : 4
+  },
+  "1415302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11415_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1501001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_Normal.png",
+    "PointType" : 2
+  },
+  "1501002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_BP.png",
+    "PointType" : 2
+  },
+  "1501003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_Ultra.png",
+    "PointType" : 2
+  },
+  "1501004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_Passive.png",
+    "PointType" : 2
+  },
+  "1501007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_Maze.png",
+    "PointType" : 2
+  },
+  "1501101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1501102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1501103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1501201" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1501202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1501203" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1501204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1501205" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1501206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1501207" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1501208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1501209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1501210" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1501420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1501_Elation.png",
+    "PointType" : 4
+  },
+  "1502001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_Normal.png",
+    "PointType" : 2
+  },
+  "1502002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_BP.png",
+    "PointType" : 2
+  },
+  "1502003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_Ultra.png",
+    "PointType" : 2
+  },
+  "1502004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_Passive.png",
+    "PointType" : 2
+  },
+  "1502007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_Maze.png",
+    "PointType" : 2
+  },
+  "1502101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1502102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1502103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1502201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1502202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1502203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1502204" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1502205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1502206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1502207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1502208" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1502209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1502210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1502420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1502_Elation.png",
+    "PointType" : 4
+  },
+  "1503001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_Normal.png",
+    "PointType" : 2
+  },
+  "1503002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_BP.png",
+    "PointType" : 2
+  },
+  "1503003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_Ultra.png",
+    "PointType" : 2
+  },
+  "1503004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_Passive.png",
+    "PointType" : 2
+  },
+  "1503007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_Maze.png",
+    "PointType" : 2
+  },
+  "1503101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1503102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1503103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1503201" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1503202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1503203" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1503204" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1503205" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1503206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1503207" : {
+    "IconPath" : "SpriteOutput/UI/IconStatusResistance.png",
+    "PointType" : 1
+  },
+  "1503208" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1503209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1503210" : {
+    "IconPath" : "SpriteOutput/UI/IconDefence.png",
+    "PointType" : 1
+  },
+  "1503420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1503_Elation.png",
+    "PointType" : 4
+  },
+  "1504001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_Normal.png",
+    "PointType" : 2
+  },
+  "1504002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_BP.png",
+    "PointType" : 2
+  },
+  "1504003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_Ultra.png",
+    "PointType" : 2
+  },
+  "1504004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_Passive.png",
+    "PointType" : 2
+  },
+  "1504007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_Maze.png",
+    "PointType" : 2
+  },
+  "1504101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1504102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1504103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1504_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1504201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1504202" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1504203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1504204" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1504205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1504206" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1504207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1504208" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1504209" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1504210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1505001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_Normal.png",
+    "PointType" : 2
+  },
+  "1505002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_BP.png",
+    "PointType" : 2
+  },
+  "1505003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_Ultra.png",
+    "PointType" : 2
+  },
+  "1505004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_Passive.png",
+    "PointType" : 2
+  },
+  "1505007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_Maze.png",
+    "PointType" : 2
+  },
+  "1505101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1505102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1505103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1505201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1505202" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1505203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1505204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1505205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1505206" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1505207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1505208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1505209" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1505210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1505420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1505_Elation.png",
+    "PointType" : 4
+  },
+  "1506001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_Normal.png",
+    "PointType" : 2
+  },
+  "1506002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_BP.png",
+    "PointType" : 2
+  },
+  "1506003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_Ultra.png",
+    "PointType" : 2
+  },
+  "1506004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_Passive.png",
+    "PointType" : 2
+  },
+  "1506007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_Maze.png",
+    "PointType" : 2
+  },
+  "1506101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1506102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1506103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1506201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1506202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1506203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1506204" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1506205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1506206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1506207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1506208" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1506209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1506210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1506420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1506_Elation.png",
+    "PointType" : 4
+  },
+  "1507001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_Normal.png",
+    "PointType" : 2
+  },
+  "1507002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_BP.png",
+    "PointType" : 2
+  },
+  "1507003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_Ultra.png",
+    "PointType" : 2
+  },
+  "1507004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_Passive.png",
+    "PointType" : 2
+  },
+  "1507007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_Maze.png",
+    "PointType" : 2
+  },
+  "1507101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1507102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1507103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1507_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1507201" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1507202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1507203" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1507204" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1507205" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1507206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1507207" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1507208" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1507209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1507210" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1508001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_Normal.png",
+    "PointType" : 2
+  },
+  "1508002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_BP.png",
+    "PointType" : 2
+  },
+  "1508003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_Ultra.png",
+    "PointType" : 2
+  },
+  "1508004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_Passive.png",
+    "PointType" : 2
+  },
+  "1508007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_Maze.png",
+    "PointType" : 2
+  },
+  "1508101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1508102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1508103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1508_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1508201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1508202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1508203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1508204" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1508205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1508206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1508207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1508208" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1508209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1508210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1509001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_Normal.png",
+    "PointType" : 2
+  },
+  "1509002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_BP.png",
+    "PointType" : 2
+  },
+  "1509003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_Ultra.png",
+    "PointType" : 2
+  },
+  "1509004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_Passive.png",
+    "PointType" : 2
+  },
+  "1509007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_Maze.png",
+    "PointType" : 2
+  },
+  "1509101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1509102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1509103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1509_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1509201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1509202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1509203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1509204" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1509205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1509206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1509207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1509208" : {
+    "IconPath" : "SpriteOutput/UI/IconThunderAddedRatio.png",
+    "PointType" : 1
+  },
+  "1509209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1509210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1510001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_Normal.png",
+    "PointType" : 2
+  },
+  "1510002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_BP.png",
+    "PointType" : 2
+  },
+  "1510003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_Ultra.png",
+    "PointType" : 2
+  },
+  "1510004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_Passive.png",
+    "PointType" : 2
+  },
+  "1510007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_Maze.png",
+    "PointType" : 2
+  },
+  "1510101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1510102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1510103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1510_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1510201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1510202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1510203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1510204" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1510205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1510206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1510207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1510208" : {
+    "IconPath" : "SpriteOutput/UI/IconFireAddedRatio.png",
+    "PointType" : 1
+  },
+  "1510209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1510210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1511001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Normal.png",
+    "PointType" : 2
+  },
+  "1511002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_BP.png",
+    "PointType" : 2
+  },
+  "1511003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Ultra.png",
+    "PointType" : 2
+  },
+  "1511004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Passive.png",
+    "PointType" : 2
+  },
+  "1511007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Maze.png",
+    "PointType" : 2
+  },
+  "1511101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1511102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1511103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1511201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1511202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1511203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1511204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1511205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1511206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1511207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1511208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1511209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1511210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "1511420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Elation.png",
+    "PointType" : 4
+  },
+  "1511601" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1511_Aeon.png",
+    "PointType" : 6
+  },
+  "1512001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_Normal.png",
+    "PointType" : 2
+  },
+  "1512002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_BP.png",
+    "PointType" : 2
+  },
+  "1512003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_Ultra.png",
+    "PointType" : 2
+  },
+  "1512004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_Passive.png",
+    "PointType" : 2
+  },
+  "1512007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_Maze.png",
+    "PointType" : 2
+  },
+  "1512101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1512102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1512103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1512_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1512201" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1512202" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1512203" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1512204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1512205" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1512206" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1512207" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1512208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1512209" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "1512210" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1512301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11512_Servant.png",
+    "PointType" : 4
+  },
+  "1512302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_11512_ServantPassive.png",
+    "PointType" : 4
+  },
+  "1513001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Normal.png",
+    "PointType" : 2
+  },
+  "1513002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_BP.png",
+    "PointType" : 2
+  },
+  "1513003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Ultra.png",
+    "PointType" : 2
+  },
+  "1513004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Passive.png",
+    "PointType" : 2
+  },
+  "1513007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Maze.png",
+    "PointType" : 2
+  },
+  "1513101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1513102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1513103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1513201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1513202" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1513203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1513204" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1513205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1513206" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1513207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1513208" : {
+    "IconPath" : "SpriteOutput/UI/IconJoy.png",
+    "PointType" : 1
+  },
+  "1513209" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1513210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1513420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Elation.png",
+    "PointType" : 4
+  },
+  "1514001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Normal.png",
+    "PointType" : 2
+  },
+  "1514002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_BP.png",
+    "PointType" : 2
+  },
+  "1514003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Ultra.png",
+    "PointType" : 2
+  },
+  "1514004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Passive.png",
+    "PointType" : 2
+  },
+  "1514007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Maze.png",
+    "PointType" : 2
+  },
+  "1514101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1514102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1514103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1514201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514202" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1514205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514206" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1514209" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1515001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Normal.png",
+    "PointType" : 2
+  },
+  "1515002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_BP.png",
+    "PointType" : 2
+  },
+  "1515003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Ultra.png",
+    "PointType" : 2
+  },
+  "1515004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Passive.png",
+    "PointType" : 2
+  },
+  "1515007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Maze.png",
+    "PointType" : 2
+  },
+  "1515101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1515102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1515103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1515201" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515203" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1515205" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515207" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1515209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515210" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
   "8001001" : {
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8001_Normal.png",
     "PointType" : 2
@@ -4678,5 +7782,325 @@
   "8006210" : {
     "IconPath" : "SpriteOutput/UI/IconBreakUp.png",
     "PointType" : 1
+  },
+  "8007001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Normal.png",
+    "PointType" : 2
+  },
+  "8007002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_BP.png",
+    "PointType" : 2
+  },
+  "8007003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Ultra.png",
+    "PointType" : 2
+  },
+  "8007004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Passive.png",
+    "PointType" : 2
+  },
+  "8007007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Maze.png",
+    "PointType" : 2
+  },
+  "8007101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree1.png",
+    "PointType" : 3
+  },
+  "8007102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree2.png",
+    "PointType" : 3
+  },
+  "8007103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree3.png",
+    "PointType" : 3
+  },
+  "8007201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8007202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8007203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8007204" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8007205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8007206" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "8007207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8007208" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8007209" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "8007210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8007301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_18007_Servant01.png",
+    "PointType" : 4
+  },
+  "8007302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_18007_ServantPassive.png",
+    "PointType" : 4
+  },
+  "8007501" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Normal02.png",
+    "PointType" : 5
+  },
+  "8008001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Normal.png",
+    "PointType" : 2
+  },
+  "8008002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_BP.png",
+    "PointType" : 2
+  },
+  "8008003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Ultra.png",
+    "PointType" : 2
+  },
+  "8008004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Passive.png",
+    "PointType" : 2
+  },
+  "8008007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Maze.png",
+    "PointType" : 2
+  },
+  "8008101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree1.png",
+    "PointType" : 3
+  },
+  "8008102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree2.png",
+    "PointType" : 3
+  },
+  "8008103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_SkillTree3.png",
+    "PointType" : 3
+  },
+  "8008201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8008202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8008203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8008204" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8008205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8008206" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "8008207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8008208" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8008209" : {
+    "IconPath" : "SpriteOutput/UI/IconMaxHP.png",
+    "PointType" : 1
+  },
+  "8008210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8008301" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_18007_Servant01.png",
+    "PointType" : 4
+  },
+  "8008302" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_18007_ServantPassive.png",
+    "PointType" : 4
+  },
+  "8008501" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8007_Normal02.png",
+    "PointType" : 5
+  },
+  "8009001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Normal.png",
+    "PointType" : 2
+  },
+  "8009002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_BP.png",
+    "PointType" : 2
+  },
+  "8009003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Ultra.png",
+    "PointType" : 2
+  },
+  "8009004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Passive.png",
+    "PointType" : 2
+  },
+  "8009007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Maze.png",
+    "PointType" : 2
+  },
+  "8009101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree1.png",
+    "PointType" : 3
+  },
+  "8009102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree2.png",
+    "PointType" : 3
+  },
+  "8009103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree3.png",
+    "PointType" : 3
+  },
+  "8009201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8009202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8009203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8009204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8009205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8009206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8009207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8009208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8009209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8009210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8009420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Elation.png",
+    "PointType" : 4
+  },
+  "8010001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Normal.png",
+    "PointType" : 2
+  },
+  "8010002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_BP.png",
+    "PointType" : 2
+  },
+  "8010003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Ultra.png",
+    "PointType" : 2
+  },
+  "8010004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Passive.png",
+    "PointType" : 2
+  },
+  "8010007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Maze.png",
+    "PointType" : 2
+  },
+  "8010101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree1.png",
+    "PointType" : 3
+  },
+  "8010102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree2.png",
+    "PointType" : 3
+  },
+  "8010103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_SkillTree3.png",
+    "PointType" : 3
+  },
+  "8010201" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8010202" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8010203" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8010204" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8010205" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8010206" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8010207" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8010208" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalDamage.png",
+    "PointType" : 1
+  },
+  "8010209" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "8010210" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "8010420" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8009_Elation.png",
+    "PointType" : 4
   }
 }
